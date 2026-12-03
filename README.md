@@ -14,23 +14,23 @@ On Github:
   
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/swirl/torus.png" width="300"></img>
 
-<img src="https://github.com/oonap0oo/P5.JS/blob/main/p5js/busy-p5js.png" width="300"></img>
-
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/munching-squares/falling-squares-text.png" width="300"></img>
 
-<img src="https://github.com/oonap0oo/P5.JS/blob/main/andxor-vibes/andxor-vibes.png" width="300"></img>
+<img src="https://github.com/oonap0oo/P5.JS/blob/main/dancing-sphere/dancing-sphere.png" width="300"></img>
+
+<img src="https://github.com/oonap0oo/P5.JS/blob/main/aizawa-attractor/aizawa-attractor.png" width="300"></img>
 
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/busy-mosaic/busy-mozaic.png" width="300"></img>
+
+<img src="https://github.com/oonap0oo/P5.JS/blob/main/p5js/busy-p5js.png" width="300"></img>
 
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/hint-of-mandelbrod/hint-julia.png" width="300"></img>
 
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/hint-of-mandelbrod/hint-mandelbrod.png" width="300"></img>
 
-<img src="https://github.com/oonap0oo/P5.JS/blob/main/swirl/swirl3D.png" width="300"></img>
-
 <img src="https://github.com/oonap0oo/P5.JS/blob/main/p5js/p5ja.png" width="300"></img>
 
-<img src="https://github.com/oonap0oo/P5.JS/blob/main/pixels/pixels.png" width="300"></img>
+
 
 </a>
 
